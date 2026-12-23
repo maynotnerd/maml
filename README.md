@@ -1,17 +1,26 @@
 # Методы и алгоритмы машинного обучения
 
-## Запуск
+## Клонирование репозитория
 
-В директории data/ должны лежать train.csv и test.csv из Kaggle.
+```bash
+git clone https://github.com/maynotnerd/maml.git
+cd maml
+```
 
-Активация окружения и установка зависимостей
+Поместите файлы `train.csv` и `test.csv` из Kaggle в папку `data/`.
+
+## Виртуальное окружение
 
 ```bash
 python3 -m venv venv
-. venv/bin/activate
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-В Jupyter откройте solution.ipynb, выберите ядро из venv и нажмите Run All.
+## Запуск
 
-Готовый прогноз сохранится в submission.csv в корне проекта.
+```bash
+jupyter nbconvert --execute --to webpdf --allow-chromium-download --ExecutePreprocessor.timeout=300 solution.ipynb
+```
+
+В корне проекта появятся `submission.csv` с прогнозами и `solution.pdf` с кодом, графиками и результатами.
