@@ -20,7 +20,7 @@ pip install -r requirements.txt
 ## Запуск
 
 ```bash
-jupyter nbconvert --execute --to webpdf --allow-chromium-download --ExecutePreprocessor.timeout=300 solution.ipynb
+jupyter notebook solution.ipynb
 ```
 
 В корне проекта появятся `submission.csv` с прогнозами и `solution.pdf` с кодом, графиками и результатами.
